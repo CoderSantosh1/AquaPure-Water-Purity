@@ -1,0 +1,45 @@
+{
+  "key": "AquaPureWhyChooseUs1",
+  "sectionType": "WhyChooseUs",
+  "folder": "whychooseus",
+  "name": "AquaPureWhyChooseUs1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "description",
+    "image",
+    "imageAlt",
+    "points"
+  ],
+  "defaultContent": {
+    "eyebrow": "WHY CHOOSE US",
+    "title": "We Deliver Reliable",
+    "titleHighlight": "Water Purity",
+    "description": "With genuine filters, quick service and a commitment to hygiene, we make sure your purifier stays efficient, safe and trouble-free.",
+    "image": "assets/images/why-choose.webp",
+    "imageAlt": "Technician servicing a water line under a sink",
+    "points": [
+      {
+        "icon": "Award",
+        "title": "Experienced Team",
+        "description": "Skilled and trained purifier technicians."
+      },
+      {
+        "icon": "Wrench",
+        "title": "Quick Response",
+        "description": "Prompt and reliable doorstep support."
+      },
+      {
+        "icon": "Shield",
+        "title": "Genuine Parts",
+        "description": "Quality filters, membranes and spares."
+      },
+      {
+        "icon": "Settings",
+        "title": "Complete Solutions",
+        "description": "Sales, installation and AMC under one roof."
+      }
+    ]
+  }
+}

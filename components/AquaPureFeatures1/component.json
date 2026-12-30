@@ -1,0 +1,38 @@
+{
+  "key": "AquaPureFeatures1",
+  "sectionType": "Features",
+  "folder": "features",
+  "name": "AquaPureFeatures1",
+  "editorFields": [
+    "icon",
+    "title",
+    "items"
+  ],
+  "defaultContent": {
+    "icon": "Droplets",
+    "title": "Trusted Water Care",
+    "items": [
+      {
+        "icon": "Headset",
+        "title": "Expert",
+        "text": "Certified Team",
+        "badge": "24/7"
+      },
+      {
+        "icon": "Calendar",
+        "title": "Quick",
+        "text": "Doorstep Service"
+      },
+      {
+        "icon": "Shield",
+        "title": "Purity",
+        "text": "Comes First"
+      },
+      {
+        "icon": "Settings",
+        "title": "Complete",
+        "text": "Water Solutions"
+      }
+    ]
+  }
+}

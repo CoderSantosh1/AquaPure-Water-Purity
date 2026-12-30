@@ -1,0 +1,43 @@
+{
+  "key": "AquaPureServices1",
+  "sectionType": "Services",
+  "folder": "services",
+  "name": "AquaPureServices1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "subtitle",
+    "cardHref",
+    "items"
+  ],
+  "defaultContent": {
+    "eyebrow": "OUR SERVICES",
+    "title": "Complete",
+    "titleHighlight": "Purifier Services",
+    "subtitle": "From installation and filter changes to repairs and commercial plants, we cover every water purification need.",
+    "cardHref": "#contact",
+    "items": [
+      {
+        "title": "RO Installation",
+        "image": "assets/images/service-installation.webp",
+        "alt": "Water purifier fitted under a kitchen sink"
+      },
+      {
+        "title": "Filter Replacement",
+        "image": "assets/images/service-filter.webp",
+        "alt": "Technician fitting a purifier connection"
+      },
+      {
+        "title": "Repair & AMC",
+        "image": "assets/images/service-repair.webp",
+        "alt": "Technician repairing pipes under a sink"
+      },
+      {
+        "title": "Commercial RO Plants",
+        "image": "assets/images/service-commercial.webp",
+        "alt": "Row of commercial water filtration tanks"
+      }
+    ]
+  }
+}

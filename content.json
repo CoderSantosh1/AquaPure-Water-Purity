@@ -1,0 +1,255 @@
+{
+  "sections": {
+    "Header": {
+      "AquaPureHeader1": {
+        "logoImage": "assets/logo/logo.svg",
+        "logoAlt": "AquaPure",
+        "logoText": "AquaPure",
+        "topBar": {
+          "emergencyLabel": "Service Helpline",
+          "phone": "+91 00000 00000",
+          "emailLabel": "Send Us Email",
+          "email": "info@example.com",
+          "locationLabel": "Our Location",
+          "address": "123 Lake View Road, Your City 000000"
+        },
+        "menu": [
+          {
+            "label": "Home",
+            "href": "#home"
+          },
+          {
+            "label": "About Us",
+            "href": "#about"
+          },
+          {
+            "label": "Services",
+            "href": "#services"
+          },
+          {
+            "label": "Why Choose Us",
+            "href": "#why"
+          },
+          {
+            "label": "FAQs",
+            "href": "#faq"
+          },
+          {
+            "label": "Contact Us",
+            "href": "#contact"
+          }
+        ],
+        "headerType": "sticky"
+      }
+    },
+    "Banner": {
+      "AquaPureBanner1": {
+        "eyebrow": "WATER PURIFIER SALES & SERVICE",
+        "title": "Pure & Healthy",
+        "titleHighlight": "Drinking Water",
+        "description": "Advanced RO, UV and UF water purifiers with expert installation, filter replacement and doorstep service for your home and office.",
+        "primaryButton": "Book a Service",
+        "primaryHref": "#contact",
+        "secondaryButton": "Our Services",
+        "secondaryHref": "#services",
+        "image": "assets/images/banner.webp",
+        "imageAlt": "Glass being filled with fresh drinking water from a kitchen tap"
+      }
+    },
+    "Features": {
+      "AquaPureFeatures1": {
+        "icon": "Droplets",
+        "title": "Trusted Water Care",
+        "items": [
+          {
+            "icon": "Headset",
+            "title": "Expert",
+            "text": "Certified Team",
+            "badge": "24/7"
+          },
+          {
+            "icon": "Calendar",
+            "title": "Quick",
+            "text": "Doorstep Service"
+          },
+          {
+            "icon": "Shield",
+            "title": "Purity",
+            "text": "Comes First"
+          },
+          {
+            "icon": "Settings",
+            "title": "Complete",
+            "text": "Water Solutions"
+          }
+        ]
+      }
+    },
+    "About": {
+      "AquaPureAbout1": {
+        "eyebrow": "ABOUT US",
+        "title": "Your Trusted Partner in",
+        "titleHighlight": "Clean Water Solutions",
+        "description": "AquaPure supplies, installs and maintains water purifiers for homes, offices and businesses. Our trained technicians respond fast and keep every purifier delivering clean, great-tasting and safe drinking water each day.",
+        "image": "assets/images/about-main.webp",
+        "imageAlt": "Fresh water running from a kitchen tap",
+        "imageSecondary": "assets/images/about-side.webp",
+        "imageSecondaryAlt": "Glass of purified drinking water",
+        "stats": [
+          {
+            "icon": "Award",
+            "value": "15+",
+            "label": "Years Experience"
+          },
+          {
+            "icon": "Users",
+            "value": "5000+",
+            "label": "Purifiers Installed"
+          },
+          {
+            "icon": "Handshake",
+            "value": "3500+",
+            "label": "Happy Families"
+          }
+        ]
+      }
+    },
+    "Services": {
+      "AquaPureServices1": {
+        "eyebrow": "OUR SERVICES",
+        "title": "Complete",
+        "titleHighlight": "Purifier Services",
+        "subtitle": "From installation and filter changes to repairs and commercial plants, we cover every water purification need.",
+        "cardHref": "#contact",
+        "items": [
+          {
+            "title": "RO Installation",
+            "image": "assets/images/service-installation.webp",
+            "alt": "Water purifier fitted under a kitchen sink"
+          },
+          {
+            "title": "Filter Replacement",
+            "image": "assets/images/service-filter.webp",
+            "alt": "Technician fitting a purifier connection"
+          },
+          {
+            "title": "Repair & AMC",
+            "image": "assets/images/service-repair.webp",
+            "alt": "Technician repairing pipes under a sink"
+          },
+          {
+            "title": "Commercial RO Plants",
+            "image": "assets/images/service-commercial.webp",
+            "alt": "Row of commercial water filtration tanks"
+          }
+        ]
+      }
+    },
+    "WhyChooseUs": {
+      "AquaPureWhyChooseUs1": {
+        "eyebrow": "WHY CHOOSE US",
+        "title": "We Deliver Reliable",
+        "titleHighlight": "Water Purity",
+        "description": "With genuine filters, quick service and a commitment to hygiene, we make sure your purifier stays efficient, safe and trouble-free.",
+        "image": "assets/images/why-choose.webp",
+        "imageAlt": "Technician servicing a water line under a sink",
+        "points": [
+          {
+            "icon": "Award",
+            "title": "Experienced Team",
+            "description": "Skilled and trained purifier technicians."
+          },
+          {
+            "icon": "Wrench",
+            "title": "Quick Response",
+            "description": "Prompt and reliable doorstep support."
+          },
+          {
+            "icon": "Shield",
+            "title": "Genuine Parts",
+            "description": "Quality filters, membranes and spares."
+          },
+          {
+            "icon": "Settings",
+            "title": "Complete Solutions",
+            "description": "Sales, installation and AMC under one roof."
+          }
+        ]
+      }
+    },
+    "FAQ": {
+      "AquaPureFAQ1": {
+        "eyebrow": "FAQS",
+        "title": "Frequently Asked",
+        "titleHighlight": "Questions",
+        "items": [
+          {
+            "question": "Which water purifier is right for my home?",
+            "answer": "It depends on your water source and TDS level. We test your water and recommend RO, UV, UF or a combination."
+          },
+          {
+            "question": "How often should filters be replaced?",
+            "answer": "Sediment and carbon filters usually need replacement every 6 to 12 months, and the RO membrane every 2 to 3 years, depending on usage and water quality."
+          },
+          {
+            "question": "Do you provide installation?",
+            "answer": "Yes. Our technicians install the purifier, check the output water and show you how to use it."
+          },
+          {
+            "question": "Do you offer an annual maintenance contract?",
+            "answer": "Yes. Our AMC plans cover scheduled servicing, filter changes and breakdown visits."
+          },
+          {
+            "question": "Do you supply purifiers for offices and businesses?",
+            "answer": "Yes. We supply and maintain commercial RO systems for offices, schools, clinics and restaurants."
+          }
+        ]
+      }
+    },
+    "Contact": {
+      "AquaPureContact1": {
+        "eyebrow": "CONTACT US",
+        "title": "Get in",
+        "titleHighlight": "Touch",
+        "description": "Need a new purifier, a filter change or a repair visit? Fill out the form below and our team will get back to you shortly.",
+        "firstNameLabel": "First Name *",
+        "lastNameLabel": "Last Name *",
+        "emailLabel": "Email *",
+        "phoneLabel": "Phone Number *",
+        "subjectLabel": "Subject *",
+        "messageLabel": "Message *",
+        "buttonText": "Send Message"
+      }
+    },
+    "Footer": {
+      "AquaPureFooter1": {
+        "logoImage": "assets/logo/logo-white.svg",
+        "logoAlt": "AquaPure",
+        "phone": "+91 00000 00000",
+        "phoneHref": "tel:+910000000000",
+        "email": "info@example.com",
+        "emailHref": "mailto:info@example.com",
+        "address": "123 Lake View Road, Your City 000000",
+        "socialLinks": [
+          {
+            "icon": "facebook",
+            "url": "https://facebook.com"
+          },
+          {
+            "icon": "instagram",
+            "url": "https://instagram.com"
+          },
+          {
+            "icon": "youtube",
+            "url": "https://youtube.com"
+          },
+          {
+            "icon": "linkedin",
+            "url": "https://linkedin.com"
+          }
+        ],
+        "copyright": "Copyright © 2026 AquaPure. All rights reserved."
+      }
+    }
+  }
+}

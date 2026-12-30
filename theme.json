@@ -1,0 +1,77 @@
+{
+  "key": "aquapure-water-purifier",
+  "title": "AquaPure Water Purifier",
+  "type": "Single Page Website",
+  "categorySlug": "home-appliances",
+  "previewImage": "assets/preview.webp",
+  "image": "assets/preview.webp",
+  "previewDescription": "AquaPure water purifier sales, installation, filter replacement and service",
+  "pages": [
+    {
+      "id": "home",
+      "label": "Home",
+      "sections": [
+        "Header",
+        "Banner",
+        "Features",
+        "About",
+        "Services",
+        "WhyChooseUs",
+        "FAQ",
+        "Contact",
+        "Footer"
+      ],
+      "sectionType": "Home"
+    }
+  ],
+  "homeSectionOrder": [
+    "Header",
+    "Banner",
+    "Features",
+    "About",
+    "Services",
+    "WhyChooseUs",
+    "FAQ",
+    "Contact",
+    "Footer"
+  ],
+  "sectionVariants": {
+    "Header": "AquaPureHeader1",
+    "Banner": "AquaPureBanner1",
+    "Features": "AquaPureFeatures1",
+    "About": "AquaPureAbout1",
+    "Services": "AquaPureServices1",
+    "WhyChooseUs": "AquaPureWhyChooseUs1",
+    "FAQ": "AquaPureFAQ1",
+    "Contact": "AquaPureContact1",
+    "Footer": "AquaPureFooter1"
+  },
+  "variables": {
+    "--blue-bg": "#06485c",
+    "--hero-bg": "#042a38",
+    "--font-body": "\"Manrope\", sans-serif",
+    "--font-sans": "var(--font-body)",
+    "--header-bg": "#ffffff",
+    "--color-text": "var(--secondary-text)",
+    "--font-serif": "var(--font-heading)",
+    "--hero-title": "#ffffff",
+    "--primary-bg": "#0891b2",
+    "--color-brand": "var(--primary-bg)",
+    "--font-button": "\"Manrope\", sans-serif",
+    "--header-text": "#06384a",
+    "--font-heading": "\"Sora\", sans-serif",
+    "--font-jakarta": "\"Manrope\", sans-serif",
+    "--primary-text": "#ffffff",
+    "--secondary-bg": "#ffffff",
+    "--color-bg-main": "var(--secondary-bg)",
+    "--color-heading": "var(--secondary-text)",
+    "--color-primary": "var(--primary-bg)",
+    "--secondary-text": "#0b3440",
+    "--primary-link-bg": "#0891b2",
+    "--color-text-light": "#2b5868",
+    "--secondary-link-bg": "#06485c",
+    "--primary-link-color": "#ffffff"
+  },
+  "order": 390,
+  "status": "Active"
+}

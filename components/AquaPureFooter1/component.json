@@ -1,0 +1,42 @@
+{
+  "key": "AquaPureFooter1",
+  "sectionType": "Footer",
+  "folder": "footer",
+  "name": "AquaPureFooter1",
+  "editorFields": [
+    "logoImage",
+    "logoAlt",
+    "phone",
+    "email",
+    "address",
+    "socialLinks"
+  ],
+  "defaultContent": {
+    "logoImage": "assets/logo/logo-white.svg",
+    "logoAlt": "AquaPure",
+    "phone": "+91 00000 00000",
+    "phoneHref": "tel:+910000000000",
+    "email": "info@example.com",
+    "emailHref": "mailto:info@example.com",
+    "address": "123 Lake View Road, Your City 000000",
+    "socialLinks": [
+      {
+        "icon": "facebook",
+        "url": "https://facebook.com"
+      },
+      {
+        "icon": "instagram",
+        "url": "https://instagram.com"
+      },
+      {
+        "icon": "youtube",
+        "url": "https://youtube.com"
+      },
+      {
+        "icon": "linkedin",
+        "url": "https://linkedin.com"
+      }
+    ],
+    "copyright": "Copyright © 2026 AquaPure. All rights reserved."
+  }
+}

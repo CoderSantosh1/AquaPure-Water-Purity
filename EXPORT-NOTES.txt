@@ -1,0 +1,5 @@
+Lestow Theme Upload package
+Theme key: aquapure-water-purifier
+Components: AquaPureHeader1, AquaPureBanner1, AquaPureFeatures1, AquaPureAbout1, AquaPureServices1, AquaPureWhyChooseUs1, AquaPureFAQ1, AquaPureContact1, AquaPureFooter1
+
+ZIP theme.json, content.json, assets/, components/, lib/ and upload at /admin/theme-upload.

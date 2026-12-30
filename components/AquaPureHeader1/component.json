@@ -1,0 +1,52 @@
+{
+  "key": "AquaPureHeader1",
+  "sectionType": "Header",
+  "folder": "header",
+  "name": "AquaPureHeader1",
+  "editorFields": [
+    "logoImage",
+    "logoAlt",
+    "logoText",
+    "topBar"
+  ],
+  "defaultContent": {
+    "logoImage": "assets/logo/logo.svg",
+    "logoAlt": "AquaPure",
+    "logoText": "AquaPure",
+    "topBar": {
+      "emergencyLabel": "Service Helpline",
+      "phone": "+91 00000 00000",
+      "emailLabel": "Send Us Email",
+      "email": "info@example.com",
+      "locationLabel": "Our Location",
+      "address": "123 Lake View Road, Your City 000000"
+    },
+    "menu": [
+      {
+        "label": "Home",
+        "href": "#home"
+      },
+      {
+        "label": "About Us",
+        "href": "#about"
+      },
+      {
+        "label": "Services",
+        "href": "#services"
+      },
+      {
+        "label": "Why Choose Us",
+        "href": "#why"
+      },
+      {
+        "label": "FAQs",
+        "href": "#faq"
+      },
+      {
+        "label": "Contact Us",
+        "href": "#contact"
+      }
+    ],
+    "headerType": "sticky"
+  }
+}

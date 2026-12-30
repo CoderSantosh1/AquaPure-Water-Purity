@@ -1,0 +1,30 @@
+{
+  "key": "AquaPureBanner1",
+  "sectionType": "Banner",
+  "folder": "banner",
+  "name": "AquaPureBanner1",
+  "editorFields": [
+    "eyebrow",
+    "title",
+    "titleHighlight",
+    "description",
+    "primaryButton",
+    "primaryHref",
+    "secondaryButton",
+    "secondaryHref",
+    "image",
+    "imageAlt"
+  ],
+  "defaultContent": {
+    "eyebrow": "WATER PURIFIER SALES & SERVICE",
+    "title": "Pure & Healthy",
+    "titleHighlight": "Drinking Water",
+    "description": "Advanced RO, UV and UF water purifiers with expert installation, filter replacement and doorstep service for your home and office.",
+    "primaryButton": "Book a Service",
+    "primaryHref": "#contact",
+    "secondaryButton": "Our Services",
+    "secondaryHref": "#services",
+    "image": "assets/images/banner.webp",
+    "imageAlt": "Glass being filled with fresh drinking water from a kitchen tap"
+  }
+}
